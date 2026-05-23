@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+agency-grt-hub.lovable.app	TRUE	/	FALSE	1999999999	__cf_bm	gETrzgtjhqAeolZUvQF5cnwMfMluIxOKzsTy3mExXFk-1779495840.8636217-1.0.1.1-rDZM.BPMpXQNvaV.0xpU74JumFqQD4jnf.AaoMv1ykVQXC0iCwLjs1EpvgPDRsi2YnxKfFkdbMRKJdKJOOuhmy.wPSC5fkLy7h_eZBkx5TL9HEnOX36Dsi814WbblxC_
+lovable.app	TRUE	/	FALSE	1999999999	SameSite	None
+
